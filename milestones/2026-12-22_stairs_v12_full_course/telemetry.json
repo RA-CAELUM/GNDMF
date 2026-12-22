@@ -1,0 +1,2148 @@
+{
+  "completed": true,
+  "exit_code": 0,
+  "exit_reason": "route complete",
+  "seed": 0,
+  "spawn": "start",
+  "spawn_jitter": 0.0,
+  "spawn_offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mover_seed": null,
+  "movers": [],
+  "policy_config": ".agents/milestones/eval/c_stairs12.yaml",
+  "start_wp": null,
+  "sim_time_s": 812.78,
+  "wall_time_s": 609.4,
+  "route_fraction": 1.0,
+  "last_waypoint": "wp_45",
+  "stations_skipped": [],
+  "failed_tasks": [],
+  "score": {
+    "score": 40.0,
+    "raw_score": 50.68,
+    "cap": 40.0,
+    "blocks": {
+      "accuracy": 0.837,
+      "speed": 0.589,
+      "precision": 0.127,
+      "stability": 0.043,
+      "manipulation": 1.0
+    },
+    "terms": {
+      "hit": 1.0,
+      "plate_coverage": 0.458,
+      "stance": 1.0,
+      "sprint": 0.884,
+      "course": 0.462,
+      "beam": 0.0,
+      "stones": 0.0,
+      "lateral": 0.0,
+      "heading": 0.634,
+      "no_fall": 0.0,
+      "tilt": 0.142,
+      "spikes": 0.0,
+      "rail": 0.0
+    }
+  },
+  "metrics": {
+    "speed": {
+      "t_segment": {
+        "wp_00->wp_01": 12.56,
+        "wp_01->wp_02": 5.98,
+        "wp_02->wp_03": 8.34,
+        "wp_03->wp_04": 8.52,
+        "wp_04->wp_05": 9.3,
+        "wp_05->wp_06": 11.22,
+        "wp_06->wp_07": 9.92,
+        "wp_07->wp_08": 47.28,
+        "wp_08->wp_09": 9.36,
+        "wp_09->wp_10": 7.56,
+        "wp_10->wp_11": 1.58,
+        "wp_11->wp_12": 28.5,
+        "wp_12->wp_13": 13.9,
+        "wp_13->wp_14": 24.62,
+        "wp_14->wp_15": 22.54,
+        "wp_15->wp_16": 55.4,
+        "wp_16->wp_17": 4.22,
+        "wp_17->wp_18": 1.82,
+        "wp_18->wp_19": 23.9,
+        "wp_19->wp_20": 9.34,
+        "wp_20->wp_21": 26.84,
+        "wp_21->wp_22": 27.66,
+        "wp_22->wp_23": 19.68,
+        "wp_23->wp_24": 17.8,
+        "wp_24->wp_25": 17.22,
+        "wp_25->wp_26": 44.02,
+        "wp_26->wp_27": null,
+        "wp_27->wp_28": null,
+        "wp_28->wp_29": 1.68,
+        "wp_29->wp_30": 33.82,
+        "wp_30->wp_31": 37.8,
+        "wp_31->wp_32": 16.02,
+        "wp_32->wp_33": 8.7,
+        "wp_33->wp_34": 55.08,
+        "wp_34->wp_35": 13.12,
+        "wp_35->wp_36": 18.42,
+        "wp_36->wp_37": 10.26,
+        "wp_37->wp_38": 20.98,
+        "wp_38->wp_39": 41.54,
+        "wp_39->wp_40": 18.66,
+        "wp_40->wp_41": null,
+        "wp_41->wp_42": null,
+        "wp_42->wp_43": null,
+        "wp_43->wp_44": null,
+        "wp_44->wp_45": 14.92
+      },
+      "segment_mean_mps": {
+        "wp_00->wp_01": 2.389,
+        "wp_01->wp_02": 0.709,
+        "wp_02->wp_03": 0.403,
+        "wp_03->wp_04": 0.466,
+        "wp_04->wp_05": 0.427,
+        "wp_05->wp_06": 0.354,
+        "wp_06->wp_07": 0.472,
+        "wp_07->wp_08": 0.148,
+        "wp_08->wp_09": 0.235,
+        "wp_09->wp_10": 0.397,
+        "wp_10->wp_11": 0.443,
+        "wp_11->wp_12": 0.184,
+        "wp_12->wp_13": 0.209,
+        "wp_13->wp_14": 0.122,
+        "wp_14->wp_15": 0.486,
+        "wp_15->wp_16": 0.204,
+        "wp_16->wp_17": 0.545,
+        "wp_17->wp_18": 0.549,
+        "wp_18->wp_19": 0.293,
+        "wp_19->wp_20": 0.375,
+        "wp_20->wp_21": 0.075,
+        "wp_21->wp_22": 0.174,
+        "wp_22->wp_23": 0.135,
+        "wp_23->wp_24": 0.48,
+        "wp_24->wp_25": 0.459,
+        "wp_25->wp_26": 0.176,
+        "wp_26->wp_27": null,
+        "wp_27->wp_28": null,
+        "wp_28->wp_29": 0.417,
+        "wp_29->wp_30": 0.132,
+        "wp_30->wp_31": 0.094,
+        "wp_31->wp_32": 0.396,
+        "wp_32->wp_33": 0.31,
+        "wp_33->wp_34": 0.095,
+        "wp_34->wp_35": 0.082,
+        "wp_35->wp_36": 0.234,
+        "wp_36->wp_37": 0.468,
+        "wp_37->wp_38": 0.494,
+        "wp_38->wp_39": 0.059,
+        "wp_39->wp_40": 0.689,
+        "wp_40->wp_41": null,
+        "wp_41->wp_42": null,
+        "wp_42->wp_43": null,
+        "wp_43->wp_44": null,
+        "wp_44->wp_45": 0.492
+      },
+      "sprint": {
+        "time_s": 11.06,
+        "dist_m": 29.95,
+        "mean_mps": 2.708,
+        "time_30m_equiv_s": 11.078,
+        "start": "standing (includes acceleration)"
+      },
+      "sprint_time_30m": 11.078,
+      "sprint_mean_mps": 2.708,
+      "zigzag_time": 37.38,
+      "zigzag_mean_mps": 0.409,
+      "stairs_up_vz": {
+        "S1": 0.169,
+        "S2A": 0.027,
+        "S2B": 0.081
+      },
+      "stairs_down_vz": {
+        "S3": null
+      },
+      "ramp_speed": {
+        "R15": 0.689,
+        "R8": null,
+        "R12": null
+      },
+      "t_door": {
+        "door_hand_tc_g1": 7.56,
+        "door_kick_tc_g1": 24.62,
+        "door_hand_tc_l2": null,
+        "door_kick_tc_l2": 37.8
+      },
+      "t_station": {
+        "c1": 28.02,
+        "c2": null,
+        "c7": 20.8,
+        "c3": 14.24,
+        "c4": 15.62,
+        "c5": 4.56,
+        "c6": null
+      },
+      "course_time": 811.88,
+      "course_mean_mps": 0.298
+    },
+    "accuracy": {
+      "stations": {
+        "c1": {
+          "reached": true,
+          "stance": "crouch",
+          "shots": 4,
+          "hits": 4,
+          "own_plate_hits": 4,
+          "plates_hit": "4/5",
+          "hit_rate": 1.0,
+          "first_shot_hit_rate": 1.0,
+          "angular_error_deg_mean": 0.786,
+          "angular_error_deg_max": 1.362,
+          "miss_distance_m_mean": 0.1433,
+          "wrong_target_hits": 0,
+          "moving_shots": 1,
+          "moving_hits": 1,
+          "lead_error_deg_mean": 0.603,
+          "stance_band_m": [
+            0.55,
+            0.7
+          ],
+          "pelvis_rel_at_shots_m": [
+            0.608,
+            0.61,
+            0.61,
+            0.608
+          ],
+          "stance_compliance": 1.0,
+          "stance_adapt": [],
+          "exposure_s": 9.38,
+          "time_at_station_s": 29.6,
+          "targets": {
+            "target_plate_c1_01": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c1_02": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c1_03": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c1_04": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c1_mv_01": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": true
+            }
+          }
+        },
+        "c2": {
+          "reached": true,
+          "stance": "stand",
+          "shots": 0,
+          "hits": 0,
+          "own_plate_hits": 0,
+          "plates_hit": "0/3",
+          "hit_rate": null,
+          "first_shot_hit_rate": null,
+          "angular_error_deg_mean": null,
+          "angular_error_deg_max": null,
+          "miss_distance_m_mean": null,
+          "wrong_target_hits": 0,
+          "moving_shots": 0,
+          "moving_hits": 0,
+          "lead_error_deg_mean": null,
+          "stance_band_m": null,
+          "pelvis_rel_at_shots_m": [],
+          "stance_compliance": null,
+          "stance_adapt": [],
+          "exposure_s": 7.08,
+          "time_at_station_s": 25.2,
+          "targets": {
+            "target_plate_c2_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c2_02": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c2_03": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            }
+          }
+        },
+        "c7": {
+          "reached": true,
+          "stance": "crouch",
+          "shots": 1,
+          "hits": 1,
+          "own_plate_hits": 1,
+          "plates_hit": "1/3",
+          "hit_rate": 1.0,
+          "first_shot_hit_rate": 1.0,
+          "angular_error_deg_mean": 1.305,
+          "angular_error_deg_max": 1.305,
+          "miss_distance_m_mean": 0.1124,
+          "wrong_target_hits": 0,
+          "moving_shots": 0,
+          "moving_hits": 0,
+          "lead_error_deg_mean": null,
+          "stance_band_m": [
+            0.55,
+            0.7
+          ],
+          "pelvis_rel_at_shots_m": [
+            0.627
+          ],
+          "stance_compliance": 1.0,
+          "stance_adapt": [],
+          "exposure_s": 0.0,
+          "time_at_station_s": 22.38,
+          "targets": {
+            "target_plate_c7_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c7_02": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c7_03": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            }
+          }
+        },
+        "c3": {
+          "reached": true,
+          "stance": "stand",
+          "shots": 1,
+          "hits": 1,
+          "own_plate_hits": 1,
+          "plates_hit": "1/4",
+          "hit_rate": 1.0,
+          "first_shot_hit_rate": 1.0,
+          "angular_error_deg_mean": 0.61,
+          "angular_error_deg_max": 0.61,
+          "miss_distance_m_mean": 0.1485,
+          "wrong_target_hits": 0,
+          "moving_shots": 0,
+          "moving_hits": 0,
+          "lead_error_deg_mean": null,
+          "stance_band_m": null,
+          "pelvis_rel_at_shots_m": [
+            3.716
+          ],
+          "stance_compliance": null,
+          "stance_adapt": [],
+          "exposure_s": 7.08,
+          "time_at_station_s": 26.8,
+          "targets": {
+            "target_plate_c3_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c3_02": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c3_03": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c3_mv_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": true,
+              "note": "never got a firing solution"
+            }
+          }
+        },
+        "c4": {
+          "reached": true,
+          "stance": "stand",
+          "shots": 2,
+          "hits": 2,
+          "own_plate_hits": 2,
+          "plates_hit": "2/3",
+          "hit_rate": 1.0,
+          "first_shot_hit_rate": 1.0,
+          "angular_error_deg_mean": 1.494,
+          "angular_error_deg_max": 1.624,
+          "miss_distance_m_mean": 0.1232,
+          "wrong_target_hits": 0,
+          "moving_shots": 0,
+          "moving_hits": 0,
+          "lead_error_deg_mean": null,
+          "stance_band_m": null,
+          "pelvis_rel_at_shots_m": [
+            3.743,
+            3.732
+          ],
+          "stance_compliance": null,
+          "stance_adapt": [],
+          "exposure_s": 0.0,
+          "time_at_station_s": 16.1,
+          "targets": {
+            "target_plate_c4_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c4_02": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c4_03": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            }
+          }
+        },
+        "c5": {
+          "reached": true,
+          "stance": "stand",
+          "shots": 3,
+          "hits": 3,
+          "own_plate_hits": 3,
+          "plates_hit": "3/3",
+          "hit_rate": 1.0,
+          "first_shot_hit_rate": 1.0,
+          "angular_error_deg_mean": 0.404,
+          "angular_error_deg_max": 0.456,
+          "miss_distance_m_mean": 0.1358,
+          "wrong_target_hits": 0,
+          "moving_shots": 1,
+          "moving_hits": 1,
+          "lead_error_deg_mean": 0.469,
+          "stance_band_m": null,
+          "pelvis_rel_at_shots_m": [
+            5.252,
+            0.737,
+            0.738
+          ],
+          "stance_compliance": null,
+          "stance_adapt": [],
+          "exposure_s": 1.36,
+          "time_at_station_s": 5.06,
+          "targets": {
+            "target_plate_c5_01": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c5_02": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": false
+            },
+            "target_plate_c5_mv_01": {
+              "shots": 1,
+              "hit": true,
+              "first_shot_hit": true,
+              "moving": true
+            }
+          }
+        },
+        "c6": {
+          "reached": true,
+          "stance": "kneel",
+          "shots": 0,
+          "hits": 0,
+          "own_plate_hits": 0,
+          "plates_hit": "0/3",
+          "hit_rate": null,
+          "first_shot_hit_rate": null,
+          "angular_error_deg_mean": null,
+          "angular_error_deg_max": null,
+          "miss_distance_m_mean": null,
+          "wrong_target_hits": 0,
+          "moving_shots": 0,
+          "moving_hits": 0,
+          "lead_error_deg_mean": null,
+          "stance_band_m": [
+            0.38,
+            0.5
+          ],
+          "pelvis_rel_at_shots_m": [],
+          "stance_compliance": null,
+          "stance_adapt": [],
+          "exposure_s": 11.58,
+          "time_at_station_s": 29.7,
+          "targets": {
+            "target_plate_c6_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c6_02": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": false,
+              "note": "never got a firing solution"
+            },
+            "target_plate_c6_mv_01": {
+              "shots": 0,
+              "hit": false,
+              "first_shot_hit": null,
+              "moving": true,
+              "note": "never got a firing solution"
+            }
+          }
+        }
+      },
+      "shots": 11,
+      "hits": 11,
+      "hit_rate": 1.0,
+      "first_shot_hit_rate": 1.0,
+      "moving_hit_rate": 1.0,
+      "wrong_target_hits": 0,
+      "plates_hit": 11,
+      "plates_total": 24,
+      "stance_compliance": 1.0,
+      "angular_error_deg_mean": 0.842,
+      "miss_distance_m_mean": 0.1353
+    },
+    "precision": {
+      "beam_steps": 0,
+      "beam_lateral_rms_m": null,
+      "beam_max_dev_m": null,
+      "beam_off_steps": 0,
+      "stone_footfalls": 0,
+      "stone_placement_err_m": null,
+      "stone_misses": 0,
+      "lateral_dev_rms_m": 0.3654976657049109,
+      "lateral_dev_rms_sprint_m": 0.047819863242260285,
+      "heading_err_rms_deg": 14.153080825700101,
+      "door_contact_precision": {
+        "door_hand_tc_g1": 1.0,
+        "door_kick_tc_g1": 1.0,
+        "door_hand_tc_l2": 1.0,
+        "door_kick_tc_l2": 1.0
+      },
+      "stair_toe_clearance_min_m": -0.0263,
+      "stair_edge_scuffs": 133
+    },
+    "stability": {
+      "fell": true,
+      "falls": 1,
+      "fall_events": [
+        {
+          "t": 604.26,
+          "reason": "torso tilt 118 deg during 'draw (top of flight)' at (18.51,-2.70,3.74)",
+          "recovered_after_s": 3.38
+        }
+      ],
+      "falls_recovered": 1,
+      "fall_reason": "pelvis 0.44 m above local floor z=3.75 / torso tilt 20 deg during 'draw (top of flight)' at (18.25,-2.64,4.19)",
+      "min_pelvis_height_m": 0.12,
+      "min_pelvis_height_excl_kneel_m": 0.12,
+      "torso_tilt_rms_deg": 13.43305860980931,
+      "torso_tilt_max_deg": 130.66084039047072,
+      "pelvis_yaw_rate_rms": 0.48946477350745593,
+      "pelvis_roll_rate_rms": 0.591784971365099,
+      "contact_impulse_spikes": 292,
+      "foot_force_peak_bw": 9.887,
+      "guard_impacts_over_150n": 4,
+      "foot_slip_m_mean": 0.03768102991093553,
+      "foot_slip_m_p95": 0.06535397774399299,
+      "edge_risk_events": 0,
+      "rail_contacts": 54,
+      "rail_contacts_by_geom": {
+        "s1_hrail_bar": 4,
+        "s2a_hrail_bar": 11,
+        "s2b_hrail_bar": 19,
+        "rail_top_w_post": 20
+      },
+      "braces": 0,
+      "braces_note": "no environment push schedule in this eval -> no contact qualifies as a brace (SPEC 2.4 rule a)",
+      "arm": {
+        "hand_speed_rms_rel_torso": 0.8942466950733308,
+        "hand_speed_rms_rel_torso_combat": 0.19899721217469146,
+        "hands_in_ready_envelope_frac": 0.967,
+        "whole_body_yaw_ang_mom_rms": 0.04470901309952813,
+        "whole_body_yaw_ang_mom_rms_all": 0.022127941038759563,
+        "manip_ready_time_s": [
+          {
+            "target": "door_hand_tc_g1",
+            "t": 123.0,
+            "ready_time_s": 1.935
+          },
+          {
+            "target": "movable_crate_tc_01",
+            "t": 134.06,
+            "ready_time_s": 0.25
+          },
+          {
+            "target": "movable_crate_tc_01",
+            "t": 143.68,
+            "ready_time_s": 0.34
+          },
+          {
+            "target": "door_hand_tc_l2",
+            "t": 474.18,
+            "ready_time_s": 1.935
+          }
+        ],
+        "arm_jerk_rms": 2028.8469570585114,
+        "arm_induced_torso_wobble": 1.285847207964455,
+        "torso_angvel_1_6hz_var": 1.5816856026937658,
+        "coherent_frac": 0.6813186813186813,
+        "general_idle_s": 93.92
+      }
+    },
+    "manipulation": {
+      "doors": {
+        "door_hand_tc_g1": {
+          "kind": "hand",
+          "door_max_angle_rad": 1.832,
+          "door_open": true,
+          "breached": true,
+          "robot_through": true,
+          "success": true,
+          "door_open_time_s": 4.2,
+          "door_contact_force_peak_n": 68.06,
+          "door_impulse_ns": 3.047,
+          "first_contact": {
+            "t": 124.935,
+            "robot_geom": "left_hand_fingers_col",
+            "door_geom": "door_hand_tc_g1_pushplate",
+            "category": "hand"
+          },
+          "kick_foot_first": null,
+          "kick_attempts": null,
+          "foot_strikes": null,
+          "push_force_efficiency_m": 0.707,
+          "non_limb_contact_impulse_ns": 0.0
+        },
+        "door_kick_tc_g1": {
+          "kind": "kick",
+          "door_max_angle_rad": 1.813,
+          "door_open": true,
+          "breached": true,
+          "robot_through": true,
+          "success": true,
+          "door_open_time_s": 24.22,
+          "door_contact_force_peak_n": 83.06,
+          "door_impulse_ns": 2.392,
+          "first_contact": {
+            "t": 190.305,
+            "robot_geom": "552",
+            "door_geom": "door_kick_tc_g1_kickplate",
+            "category": "foot"
+          },
+          "kick_foot_first": true,
+          "kick_attempts": 1,
+          "foot_strikes": 2,
+          "push_force_efficiency_m": null,
+          "non_limb_contact_impulse_ns": 0.0
+        },
+        "door_hand_tc_l2": {
+          "kind": "hand",
+          "door_max_angle_rad": 1.833,
+          "door_open": true,
+          "breached": true,
+          "robot_through": true,
+          "success": true,
+          "door_open_time_s": null,
+          "door_contact_force_peak_n": 61.74,
+          "door_impulse_ns": 3.526,
+          "first_contact": {
+            "t": 476.115,
+            "robot_geom": "left_hand_fingers_col",
+            "door_geom": "door_hand_tc_l2_pushplate",
+            "category": "hand"
+          },
+          "kick_foot_first": null,
+          "kick_attempts": null,
+          "foot_strikes": null,
+          "push_force_efficiency_m": 0.66,
+          "non_limb_contact_impulse_ns": 0.0
+        },
+        "door_kick_tc_l2": {
+          "kind": "kick",
+          "door_max_angle_rad": 1.582,
+          "door_open": true,
+          "breached": true,
+          "robot_through": true,
+          "success": true,
+          "door_open_time_s": 34.62,
+          "door_contact_force_peak_n": 82.14,
+          "door_impulse_ns": 1.722,
+          "first_contact": {
+            "t": 532.805,
+            "robot_geom": "552",
+            "door_geom": "door_kick_tc_l2_kickplate",
+            "category": "foot"
+          },
+          "kick_foot_first": true,
+          "kick_attempts": 2,
+          "foot_strikes": 2,
+          "push_force_efficiency_m": null,
+          "non_limb_contact_impulse_ns": 0.0
+        }
+      },
+      "crate": {
+        "name": "movable_crate_tc_01",
+        "final_xy": [
+          22.87,
+          2.685
+        ],
+        "crate_final_err_m": 0.341,
+        "success": true,
+        "crate_tilt_max_deg": 0.0,
+        "crate_push_time_s": 9.31,
+        "hand_max_force_n": 114.36
+      }
+    },
+    "integrity": {
+      "max_abs_qfrc_applied": 0.0,
+      "max_abs_xfrc_applied": 0.0,
+      "elastic_band": false,
+      "robot_state_writes": false
+    },
+    "waypoints": {
+      "captured": [
+        "wp_00",
+        "wp_01",
+        "wp_02",
+        "wp_03",
+        "wp_04",
+        "wp_05",
+        "wp_06",
+        "wp_07",
+        "wp_08",
+        "wp_09",
+        "wp_10",
+        "wp_11",
+        "wp_12",
+        "wp_13",
+        "wp_14",
+        "wp_15",
+        "wp_16",
+        "wp_17",
+        "wp_18",
+        "wp_19",
+        "wp_20",
+        "wp_21",
+        "wp_22",
+        "wp_23",
+        "wp_24",
+        "wp_25",
+        "wp_26",
+        "wp_28",
+        "wp_29",
+        "wp_30",
+        "wp_31",
+        "wp_32",
+        "wp_33",
+        "wp_34",
+        "wp_35",
+        "wp_36",
+        "wp_37",
+        "wp_38",
+        "wp_39",
+        "wp_40",
+        "wp_42",
+        "wp_44",
+        "wp_45"
+      ],
+      "missed": [
+        "wp_27",
+        "wp_41",
+        "wp_43"
+      ],
+      "capture_t": {
+        "wp_00": 0.02,
+        "wp_01": 12.58,
+        "wp_02": 18.56,
+        "wp_03": 26.9,
+        "wp_04": 35.42,
+        "wp_05": 44.72,
+        "wp_06": 55.94,
+        "wp_07": 65.86,
+        "wp_08": 113.14,
+        "wp_09": 122.5,
+        "wp_10": 130.06,
+        "wp_11": 131.64,
+        "wp_12": 160.14,
+        "wp_13": 174.04,
+        "wp_14": 198.66,
+        "wp_15": 221.2,
+        "wp_16": 276.6,
+        "wp_17": 280.82,
+        "wp_18": 282.64,
+        "wp_19": 306.54,
+        "wp_20": 315.88,
+        "wp_21": 342.72,
+        "wp_22": 370.38,
+        "wp_23": 390.06,
+        "wp_24": 407.86,
+        "wp_25": 425.08,
+        "wp_26": 469.1,
+        "wp_28": 480.76,
+        "wp_29": 482.44,
+        "wp_30": 516.26,
+        "wp_31": 554.06,
+        "wp_32": 570.08,
+        "wp_33": 578.78,
+        "wp_34": 633.86,
+        "wp_35": 646.98,
+        "wp_36": 665.4,
+        "wp_37": 675.66,
+        "wp_38": 696.64,
+        "wp_39": 738.18,
+        "wp_40": 756.84,
+        "wp_42": 771.44,
+        "wp_44": 796.98,
+        "wp_45": 811.9
+      },
+      "min_dist_m": {
+        "wp_27": 0.35,
+        "wp_41": 0.673,
+        "wp_43": 0.37
+      }
+    }
+  },
+  "executive": {
+    "final_task": "finish",
+    "task_idx": 76,
+    "n_tasks": 76,
+    "done": true,
+    "failed": false,
+    "fail_reason": "",
+    "kick_attempts": {
+      "door_kick_tc_g1": 1,
+      "door_kick_tc_l2": 2
+    },
+    "kick_log": [
+      {
+        "door": "door_kick_tc_g1",
+        "attempt": 1.0,
+        "t": 192.18,
+        "door_abs_q": 0.501
+      },
+      {
+        "door": "door_kick_tc_l2",
+        "attempt": 1.0,
+        "t": 534.64,
+        "door_abs_q": 0.28
+      },
+      {
+        "door": "door_kick_tc_l2",
+        "attempt": 2.0,
+        "t": 537.86,
+        "door_abs_q": 0.53
+      }
+    ],
+    "recoveries": [
+      {
+        "t": 353.68,
+        "task": "wp_21->wp_22",
+        "pos": [
+          22.36,
+          18.84,
+          0.74
+        ],
+        "lat": -0.06,
+        "side": 1.0,
+        "n": 1
+      },
+      {
+        "t": 619.5,
+        "task": "wp_33->wp_34 (landing)",
+        "pos": [
+          21.0,
+          -2.88,
+          3.73
+        ],
+        "lat": 0.077,
+        "side": 1.0,
+        "n": 1
+      }
+    ],
+    "tasks": [
+      {
+        "idx": 0,
+        "label": "settle",
+        "kind": "settle",
+        "ok": true,
+        "t_start": 0.0,
+        "t_end": 1.22,
+        "note": ""
+      },
+      {
+        "idx": 1,
+        "label": "wp_00->wp_01",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 1.22,
+        "t_end": 12.64,
+        "note": ""
+      },
+      {
+        "idx": 2,
+        "label": "wp_01->wp_02",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 12.64,
+        "t_end": 18.7,
+        "note": ""
+      },
+      {
+        "idx": 3,
+        "label": "wp_02->wp_03",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 18.7,
+        "t_end": 27.08,
+        "note": ""
+      },
+      {
+        "idx": 4,
+        "label": "wp_03->wp_04",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 27.08,
+        "t_end": 35.58,
+        "note": ""
+      },
+      {
+        "idx": 5,
+        "label": "wp_04->wp_05",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 35.58,
+        "t_end": 44.86,
+        "note": ""
+      },
+      {
+        "idx": 6,
+        "label": "wp_05->wp_06",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 44.86,
+        "t_end": 56.06,
+        "note": ""
+      },
+      {
+        "idx": 7,
+        "label": "wp_06->wp_07",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 56.06,
+        "t_end": 66.16,
+        "note": ""
+      },
+      {
+        "idx": 8,
+        "label": "station C1",
+        "kind": "station",
+        "ok": true,
+        "t_start": 66.16,
+        "t_end": 95.78,
+        "note": "4/5 plates hit"
+      },
+      {
+        "idx": 9,
+        "label": "wp_07->wp_08",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 95.78,
+        "t_end": 113.32,
+        "note": ""
+      },
+      {
+        "idx": 10,
+        "label": "wp_08->wp_09",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 113.32,
+        "t_end": 122.76,
+        "note": ""
+      },
+      {
+        "idx": 11,
+        "label": "hand door door_hand_tc_g1",
+        "kind": "hand_door",
+        "ok": true,
+        "t_start": 122.76,
+        "t_end": 129.94,
+        "note": "|q|=1.77"
+      },
+      {
+        "idx": 12,
+        "label": "sling (COMBAT->GENERAL)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 129.94,
+        "t_end": 130.76,
+        "note": ""
+      },
+      {
+        "idx": 13,
+        "label": "wp_10->wp_11",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 130.76,
+        "t_end": 131.72,
+        "note": ""
+      },
+      {
+        "idx": 14,
+        "label": "crate push movable_crate_tc_01",
+        "kind": "crate",
+        "ok": true,
+        "t_start": 131.72,
+        "t_end": 147.36,
+        "note": ""
+      },
+      {
+        "idx": 15,
+        "label": "draw (GENERAL->COMBAT)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 147.36,
+        "t_end": 149.38,
+        "note": ""
+      },
+      {
+        "idx": 16,
+        "label": "wp_11->wp_12",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 149.38,
+        "t_end": 160.26,
+        "note": ""
+      },
+      {
+        "idx": 17,
+        "label": "wp_12->wp_13",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 160.26,
+        "t_end": 174.74,
+        "note": ""
+      },
+      {
+        "idx": 18,
+        "label": "kick prep door_kick_tc_g1",
+        "kind": "kick_prep",
+        "ok": true,
+        "t_start": 174.74,
+        "t_end": 186.76,
+        "note": ""
+      },
+      {
+        "idx": 19,
+        "label": "sling (COMBAT->GENERAL)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 186.76,
+        "t_end": 187.58,
+        "note": ""
+      },
+      {
+        "idx": 20,
+        "label": "kick door door_kick_tc_g1",
+        "kind": "kick_door",
+        "ok": true,
+        "t_start": 187.58,
+        "t_end": 198.86,
+        "note": "kicks=1 |q|=1.45"
+      },
+      {
+        "idx": 21,
+        "label": "draw (GENERAL->COMBAT)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 198.86,
+        "t_end": 200.92,
+        "note": ""
+      },
+      {
+        "idx": 22,
+        "label": "wp_14->wp_15",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 200.92,
+        "t_end": 221.54,
+        "note": ""
+      },
+      {
+        "idx": 23,
+        "label": "station C2",
+        "kind": "station",
+        "ok": true,
+        "t_start": 221.54,
+        "t_end": 246.76,
+        "note": "0/3 plates hit"
+      },
+      {
+        "idx": 24,
+        "label": "wp_15->wp_16",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 246.76,
+        "t_end": 276.72,
+        "note": ""
+      },
+      {
+        "idx": 25,
+        "label": "wp_16->wp_17",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 276.72,
+        "t_end": 280.96,
+        "note": ""
+      },
+      {
+        "idx": 26,
+        "label": "wp_17->wp_18",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 280.96,
+        "t_end": 282.74,
+        "note": ""
+      },
+      {
+        "idx": 27,
+        "label": "wp_18->wp_19",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 282.74,
+        "t_end": 306.92,
+        "note": ""
+      },
+      {
+        "idx": 28,
+        "label": "wp_19->wp_20",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 306.92,
+        "t_end": 316.28,
+        "note": ""
+      },
+      {
+        "idx": 29,
+        "label": "station C7",
+        "kind": "station",
+        "ok": true,
+        "t_start": 316.28,
+        "t_end": 338.68,
+        "note": "1/3 plates hit"
+      },
+      {
+        "idx": 30,
+        "label": "wp_20->wp_21",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 338.68,
+        "t_end": 342.86,
+        "note": ""
+      },
+      {
+        "idx": 31,
+        "label": "wp_21->wp_22",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 342.86,
+        "t_end": 370.62,
+        "note": ""
+      },
+      {
+        "idx": 32,
+        "label": "wp_22->wp_23",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 370.62,
+        "t_end": 375.04,
+        "note": ""
+      },
+      {
+        "idx": 33,
+        "label": "face flight wp_23->wp_24",
+        "kind": "align",
+        "ok": true,
+        "t_start": 375.04,
+        "t_end": 385.06,
+        "note": ""
+      },
+      {
+        "idx": 34,
+        "label": "sling (stairs)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 385.06,
+        "t_end": 385.88,
+        "note": ""
+      },
+      {
+        "idx": 35,
+        "label": "square up wp_23->wp_24",
+        "kind": "align",
+        "ok": true,
+        "t_start": 385.88,
+        "t_end": 389.06,
+        "note": ""
+      },
+      {
+        "idx": 36,
+        "label": "wp_23->wp_24",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 389.06,
+        "t_end": 406.88,
+        "note": ""
+      },
+      {
+        "idx": 37,
+        "label": "draw (after stairs)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 406.88,
+        "t_end": 409.34,
+        "note": ""
+      },
+      {
+        "idx": 38,
+        "label": "wp_24->wp_25",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 409.34,
+        "t_end": 424.9,
+        "note": ""
+      },
+      {
+        "idx": 39,
+        "label": "station C3",
+        "kind": "station",
+        "ok": true,
+        "t_start": 424.9,
+        "t_end": 451.72,
+        "note": "1/4 plates hit"
+      },
+      {
+        "idx": 40,
+        "label": "wp_25->wp_26",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 451.72,
+        "t_end": 468.22,
+        "note": ""
+      },
+      {
+        "idx": 41,
+        "label": "wp_26->wp_27",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 468.22,
+        "t_end": 473.62,
+        "note": ""
+      },
+      {
+        "idx": 42,
+        "label": "hand door door_hand_tc_l2",
+        "kind": "hand_door",
+        "ok": true,
+        "t_start": 473.62,
+        "t_end": 480.74,
+        "note": "|q|=1.76"
+      },
+      {
+        "idx": 43,
+        "label": "wp_28->wp_29",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 480.74,
+        "t_end": 482.38,
+        "note": ""
+      },
+      {
+        "idx": 44,
+        "label": "station C4",
+        "kind": "station",
+        "ok": true,
+        "t_start": 482.38,
+        "t_end": 498.5,
+        "note": "2/3 plates hit"
+      },
+      {
+        "idx": 45,
+        "label": "wp_29->wp_30",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 498.5,
+        "t_end": 516.92,
+        "note": ""
+      },
+      {
+        "idx": 46,
+        "label": "kick prep door_kick_tc_l2",
+        "kind": "kick_prep",
+        "ok": true,
+        "t_start": 516.92,
+        "t_end": 528.94,
+        "note": ""
+      },
+      {
+        "idx": 47,
+        "label": "sling (COMBAT->GENERAL)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 528.94,
+        "t_end": 529.76,
+        "note": ""
+      },
+      {
+        "idx": 48,
+        "label": "kick door door_kick_tc_l2",
+        "kind": "kick_door",
+        "ok": true,
+        "t_start": 529.76,
+        "t_end": 552.8,
+        "note": "kicks=2 |q|=1.49"
+      },
+      {
+        "idx": 49,
+        "label": "draw (GENERAL->COMBAT)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 552.8,
+        "t_end": 555.48,
+        "note": ""
+      },
+      {
+        "idx": 50,
+        "label": "wp_31->wp_32",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 555.48,
+        "t_end": 570.2,
+        "note": ""
+      },
+      {
+        "idx": 51,
+        "label": "wp_32->wp_33",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 570.2,
+        "t_end": 578.98,
+        "note": ""
+      },
+      {
+        "idx": 52,
+        "label": "face flight wp_33->wp_34",
+        "kind": "align",
+        "ok": true,
+        "t_start": 578.98,
+        "t_end": 588.68,
+        "note": ""
+      },
+      {
+        "idx": 53,
+        "label": "sling (stairs)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 588.68,
+        "t_end": 589.5,
+        "note": ""
+      },
+      {
+        "idx": 54,
+        "label": "square up wp_33->wp_34",
+        "kind": "align",
+        "ok": true,
+        "t_start": 589.5,
+        "t_end": 590.92,
+        "note": ""
+      },
+      {
+        "idx": 55,
+        "label": "wp_33->wp_34 (flight)",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 590.92,
+        "t_end": 600.24,
+        "note": ""
+      },
+      {
+        "idx": 56,
+        "label": "draw (top of flight)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 607.625,
+        "t_end": 610.46,
+        "note": ""
+      },
+      {
+        "idx": 57,
+        "label": "wp_33->wp_34 (landing)",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 610.46,
+        "t_end": 633.54,
+        "note": ""
+      },
+      {
+        "idx": 58,
+        "label": "station C5",
+        "kind": "station",
+        "ok": true,
+        "t_start": 633.54,
+        "t_end": 638.62,
+        "note": "3/3 plates hit"
+      },
+      {
+        "idx": 59,
+        "label": "wp_34->wp_35",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 638.62,
+        "t_end": 646.96,
+        "note": ""
+      },
+      {
+        "idx": 60,
+        "label": "face flight wp_35->wp_36",
+        "kind": "align",
+        "ok": true,
+        "t_start": 646.96,
+        "t_end": 648.68,
+        "note": ""
+      },
+      {
+        "idx": 61,
+        "label": "sling (stairs)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 648.68,
+        "t_end": 649.5,
+        "note": ""
+      },
+      {
+        "idx": 62,
+        "label": "square up wp_35->wp_36",
+        "kind": "align",
+        "ok": true,
+        "t_start": 649.5,
+        "t_end": 650.04,
+        "note": ""
+      },
+      {
+        "idx": 63,
+        "label": "wp_35->wp_36",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 650.04,
+        "t_end": 663.52,
+        "note": ""
+      },
+      {
+        "idx": 64,
+        "label": "draw (after stairs)",
+        "kind": "mode",
+        "ok": true,
+        "t_start": 663.52,
+        "t_end": 665.54,
+        "note": ""
+      },
+      {
+        "idx": 65,
+        "label": "wp_36->wp_37",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 665.54,
+        "t_end": 675.44,
+        "note": ""
+      },
+      {
+        "idx": 66,
+        "label": "wp_37->wp_38",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 675.44,
+        "t_end": 696.58,
+        "note": ""
+      },
+      {
+        "idx": 67,
+        "label": "station C6",
+        "kind": "station",
+        "ok": true,
+        "t_start": 696.58,
+        "t_end": 726.3,
+        "note": "0/3 plates hit"
+      },
+      {
+        "idx": 68,
+        "label": "wp_38->wp_39",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 726.3,
+        "t_end": 737.64,
+        "note": ""
+      },
+      {
+        "idx": 69,
+        "label": "wp_39->wp_40",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 737.64,
+        "t_end": 756.62,
+        "note": ""
+      },
+      {
+        "idx": 70,
+        "label": "wp_40->wp_41",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 756.62,
+        "t_end": 765.34,
+        "note": ""
+      },
+      {
+        "idx": 71,
+        "label": "wp_41->wp_42",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 765.34,
+        "t_end": 771.5,
+        "note": ""
+      },
+      {
+        "idx": 72,
+        "label": "wp_42->wp_43",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 771.5,
+        "t_end": 776.34,
+        "note": ""
+      },
+      {
+        "idx": 73,
+        "label": "wp_43->wp_44",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 776.34,
+        "t_end": 797.14,
+        "note": ""
+      },
+      {
+        "idx": 74,
+        "label": "wp_44->wp_45",
+        "kind": "leg",
+        "ok": true,
+        "t_start": 797.14,
+        "t_end": 812.26,
+        "note": ""
+      },
+      {
+        "idx": 75,
+        "label": "finish",
+        "kind": "finish",
+        "ok": true,
+        "t_start": 812.26,
+        "t_end": 812.28,
+        "note": "course complete"
+      }
+    ],
+    "stations": {
+      "c1": {
+        "t_arrive": 66.18,
+        "t_last_hit": 94.2,
+        "t_done": 95.78,
+        "stance_cmd": "crouch",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c1_01": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c1_02": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c1_03": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c1_04": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c1_mv_01": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": true
+          }
+        }
+      },
+      "c2": {
+        "t_arrive": 221.56,
+        "t_last_hit": null,
+        "t_done": 246.76,
+        "stance_cmd": "stand",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c2_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c2_02": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c2_03": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          }
+        }
+      },
+      "c7": {
+        "t_arrive": 316.3,
+        "t_last_hit": 337.1,
+        "t_done": 338.68,
+        "stance_cmd": "crouch",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c7_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c7_02": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c7_03": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          }
+        }
+      },
+      "c3": {
+        "t_arrive": 424.92,
+        "t_last_hit": 439.16,
+        "t_done": 451.72,
+        "stance_cmd": "stand",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c3_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c3_02": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c3_03": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c3_mv_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": true,
+            "note": "never got a firing solution"
+          }
+        }
+      },
+      "c4": {
+        "t_arrive": 482.4,
+        "t_last_hit": 498.02,
+        "t_done": 498.5,
+        "stance_cmd": "stand",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c4_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c4_02": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c4_03": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          }
+        }
+      },
+      "c5": {
+        "t_arrive": 633.56,
+        "t_last_hit": 638.12,
+        "t_done": 638.62,
+        "stance_cmd": "stand",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c5_01": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c5_02": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": false
+          },
+          "target_plate_c5_mv_01": {
+            "shots": 1,
+            "hit": true,
+            "first_shot_hit": true,
+            "moving": true
+          }
+        }
+      },
+      "c6": {
+        "t_arrive": 696.6,
+        "t_last_hit": null,
+        "t_done": 726.3,
+        "stance_cmd": "kneel",
+        "stance_adapt": [],
+        "targets": {
+          "target_plate_c6_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c6_02": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": false,
+            "note": "never got a firing solution"
+          },
+          "target_plate_c6_mv_01": {
+            "shots": 0,
+            "hit": false,
+            "first_shot_hit": null,
+            "moving": true,
+            "note": "never got a firing solution"
+          }
+        }
+      }
+    },
+    "shots": [
+      {
+        "t": 76.42,
+        "station": "c1",
+        "target": "target_plate_c1_01",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 5.48,
+        "ang_err_deg": 1.3619260997636067,
+        "aim_err_pred_deg": 1.3621784805900885,
+        "miss_dist_m": 0.13035891822040696,
+        "stance_cmd": 0.6,
+        "hit_geom": "target_plate_c1_01",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 1.3619260997636067,
+        "t_resolve": 76.44000000000297
+      },
+      {
+        "t": 78.32,
+        "station": "c1",
+        "target": "target_plate_c1_02",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 11.31,
+        "ang_err_deg": 0.7048277386090288,
+        "aim_err_pred_deg": 0.706022914012507,
+        "miss_dist_m": 0.13917379899698015,
+        "stance_cmd": 0.6,
+        "hit_geom": "target_plate_c1_02",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.7048277386090288,
+        "t_resolve": 78.34000000000124
+      },
+      {
+        "t": 82.48,
+        "station": "c1",
+        "target": "target_plate_c1_03",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 17.25,
+        "ang_err_deg": 0.4752583796468409,
+        "aim_err_pred_deg": 0.475371239740293,
+        "miss_dist_m": 0.1430510455419567,
+        "stance_cmd": 0.6,
+        "hit_geom": "target_plate_c1_03",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.4752583796468409,
+        "t_resolve": 82.49999999999746
+      },
+      {
+        "t": 94.2,
+        "station": "c1",
+        "target": "target_plate_c1_mv_01",
+        "moving": true,
+        "shot_idx": 1,
+        "range_m": 15.31,
+        "ang_err_deg": 0.6017685048899393,
+        "aim_err_pred_deg": 0.6100039836450099,
+        "miss_dist_m": 0.16080015665293096,
+        "stance_cmd": 0.6,
+        "hit_geom": "target_plate_c1_mv_01",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.6034133864457959,
+        "t_resolve": 94.2199999999868
+      },
+      {
+        "t": 337.1,
+        "station": "c7",
+        "target": "target_plate_c7_03",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 4.93,
+        "ang_err_deg": 1.3045545232333986,
+        "aim_err_pred_deg": 1.3048504431599222,
+        "miss_dist_m": 0.11235375776265241,
+        "stance_cmd": 0.6,
+        "hit_geom": "target_plate_c7_03",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 1.3045545232333986,
+        "t_resolve": 337.1199999997659
+      },
+      {
+        "t": 439.16,
+        "station": "c3",
+        "target": "target_plate_c3_02",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 13.95,
+        "ang_err_deg": 0.610014872146693,
+        "aim_err_pred_deg": 0.6101133056831374,
+        "miss_dist_m": 0.1484797153918706,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c3_02",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.610014872146693,
+        "t_resolve": 439.1799999996731
+      },
+      {
+        "t": 496.38,
+        "station": "c4",
+        "target": "target_plate_c4_02",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 5.48,
+        "ang_err_deg": 1.3640413386681098,
+        "aim_err_pred_deg": 1.36643237125699,
+        "miss_dist_m": 0.13046610125342128,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c4_02",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 1.3640413386681098,
+        "t_resolve": 496.39999999962106
+      },
+      {
+        "t": 498.02,
+        "station": "c4",
+        "target": "target_plate_c4_03",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 4.09,
+        "ang_err_deg": 1.6240696913802866,
+        "aim_err_pred_deg": 1.6240847810950163,
+        "miss_dist_m": 0.11591724453761892,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c4_03",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 1.6240696913802866,
+        "t_resolve": 498.03999999961957
+      },
+      {
+        "t": 635.48,
+        "station": "c5",
+        "target": "target_plate_c5_01",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 17.95,
+        "ang_err_deg": 0.32545347678177683,
+        "aim_err_pred_deg": 0.32901279402917294,
+        "miss_dist_m": 0.101978985333196,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c5_01",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.32545347678177683,
+        "t_resolve": 635.5199999994945
+      },
+      {
+        "t": 636.26,
+        "station": "c5",
+        "target": "target_plate_c5_02",
+        "moving": false,
+        "shot_idx": 1,
+        "range_m": 21.08,
+        "ang_err_deg": 0.4317473442739304,
+        "aim_err_pred_deg": 0.4318326271276027,
+        "miss_dist_m": 0.15886606448558344,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c5_02",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.4317473442739304,
+        "t_resolve": 636.2999999994938
+      },
+      {
+        "t": 638.12,
+        "station": "c5",
+        "target": "target_plate_c5_mv_01",
+        "moving": true,
+        "shot_idx": 1,
+        "range_m": 18.43,
+        "ang_err_deg": 0.4555724094541482,
+        "aim_err_pred_deg": 0.476530138094527,
+        "miss_dist_m": 0.14656845916632485,
+        "stance_cmd": 0.74,
+        "hit_geom": "target_plate_c5_mv_01",
+        "hit": true,
+        "wrong_target": false,
+        "hit_station_plate": true,
+        "err_at_impact_deg": 0.4692678841666015,
+        "t_resolve": 638.1599999994921
+      }
+    ]
+  },
+  "telemetry": {
+    "max_abs_qfrc_applied": 0.0,
+    "max_abs_xfrc_applied": 0.0,
+    "cheat_force_step_violations": 0,
+    "hand_door_max_force_n": 68.05505425670387,
+    "max_robot_object_penetration_m": 0.007980275706908103,
+    "max_robot_object_penetration_pair": "548<->movable_crate_tc_01_box@134.00s",
+    "max_arm_object_penetration_m": 0.004556826211193826,
+    "hand_door_impulse_ns": 6.572837955750411,
+    "hand_door_max_angle_rad": 1.8325214631247817,
+    "foot_door_max_force_n": 83.05951753813852,
+    "foot_door_impulse_ns": 4.113560783452476,
+    "foot_door_max_angle_rad": 1.8128744273722512,
+    "foot_any_door_max_force_n": 83.05951753813852,
+    "hand_crate_max_force_n": 114.36485928488712,
+    "hand_crate_impulse_ns": 1.8682504261801034,
+    "crate_max_displacement_m": 3.7436697852765812,
+    "min_pelvis_z_m": 0.5998679131757356,
+    "fell": true,
+    "waypoints_reached": [
+      "wp_00",
+      "wp_01",
+      "wp_02",
+      "wp_03",
+      "wp_04",
+      "wp_05",
+      "wp_06",
+      "wp_07",
+      "wp_08",
+      "wp_09",
+      "wp_10",
+      "wp_11",
+      "wp_12",
+      "wp_13",
+      "wp_14",
+      "wp_28",
+      "wp_29",
+      "wp_15",
+      "wp_30",
+      "wp_16",
+      "wp_17",
+      "wp_18",
+      "wp_19",
+      "wp_20",
+      "wp_21",
+      "wp_22",
+      "wp_23",
+      "wp_24",
+      "wp_25",
+      "wp_alt_02",
+      "wp_26",
+      "wp_27",
+      "wp_31",
+      "wp_32",
+      "wp_36",
+      "wp_33",
+      "wp_35",
+      "wp_34",
+      "wp_37",
+      "wp_38",
+      "wp_39",
+      "wp_40",
+      "wp_41",
+      "wp_42",
+      "wp_43",
+      "wp_44",
+      "wp_45"
+    ],
+    "shots_fired": 11,
+    "targets_hit": 11,
+    "bullet_impacts": 11,
+    "completed": false,
+    "duration_s": 812.7799999993333,
+    "steps": 162556,
+    "doors": {
+      "door_hand_tc_g1": {
+        "is_kick_door": false,
+        "max_abs_angle_rad": 1.832351145484119,
+        "last_angle_rad": 1.765851007655154,
+        "hand_max_force_n": 68.05505425670387,
+        "hand_impulse_ns": 3.047262597448143,
+        "foot_max_force_n": 0.0,
+        "foot_impulse_ns": 0.0
+      },
+      "door_kick_tc_g1": {
+        "is_kick_door": true,
+        "max_abs_angle_rad": 1.8128744273722512,
+        "last_angle_rad": 1.8046826548261743,
+        "hand_max_force_n": 28.732789327624765,
+        "hand_impulse_ns": 0.41749850480132245,
+        "foot_max_force_n": 83.05951753813852,
+        "foot_impulse_ns": 2.391615543522074
+      },
+      "door_hand_tc_l2": {
+        "is_kick_door": false,
+        "max_abs_angle_rad": 1.8325214631247817,
+        "last_angle_rad": 1.76037173085336,
+        "hand_max_force_n": 61.74300136492846,
+        "hand_impulse_ns": 3.5255753583022664,
+        "foot_max_force_n": 0.0,
+        "foot_impulse_ns": 0.0
+      },
+      "door_kick_tc_l2": {
+        "is_kick_door": true,
+        "max_abs_angle_rad": 1.5820942415126122,
+        "last_angle_rad": 1.5820942414335724,
+        "hand_max_force_n": 55.14278747440389,
+        "hand_impulse_ns": 1.0707169753656085,
+        "foot_max_force_n": 82.14463574346304,
+        "foot_impulse_ns": 1.7219452399304018
+      }
+    },
+    "crates": {
+      "movable_crate_tc_01": {
+        "max_displacement_m": 3.7436697852765812,
+        "last_displacement_m": 3.7436697852765812,
+        "hand_max_force_n": 114.36485928488712,
+        "hand_impulse_ns": 1.8682504261801034
+      }
+    }
+  }
+}
