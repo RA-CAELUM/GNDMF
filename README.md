@@ -5,6 +5,7 @@ Every clip is a real rollout with zero cheat forces.
 
 | Date | Milestone | Preview | Result |
 |---|---|---|---|
+| 2026-12-22 | [soldier_22e_training_match_model](milestones/2026-12-22_soldier_22e_training_match_model/) | <img src="milestones/2026-12-22_soldier_22e_training_match_model/preview.gif" width="240"> |  |
 | 2026-12-22 | [soldier_22d_best_full_course](milestones/2026-12-22_soldier_22d_best_full_course/) | <img src="milestones/2026-12-22_soldier_22d_best_full_course/preview.gif" width="240"> |  |
 | 2026-12-22 | [soldier_22c_full_course_no_falls](milestones/2026-12-22_soldier_22c_full_course_no_falls/) | <img src="milestones/2026-12-22_soldier_22c_full_course_no_falls/preview.gif" width="240"> |  |
 | 2026-12-22 | [2026-12-22_slow_stairs_no_falls](milestones/2026-12-22_2026-12-22_slow_stairs_no_falls/) | <img src="milestones/2026-12-22_2026-12-22_slow_stairs_no_falls/preview.gif" width="240"> |  |
