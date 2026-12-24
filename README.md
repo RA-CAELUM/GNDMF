@@ -5,6 +5,7 @@ Every clip is a real rollout with zero cheat forces.
 
 | Date | Milestone | Preview | Result |
 |---|---|---|---|
+| 2026-12-24 | [xm29_course_nocrate](milestones/2026-12-24_xm29_course_nocrate/) | <img src="milestones/2026-12-24_xm29_course_nocrate/preview.gif" width="240"> |  |
 | 2026-12-24 | [mw_stride_v5_course](milestones/2026-12-24_mw_stride_v5_course/) | <img src="milestones/2026-12-24_mw_stride_v5_course/preview.gif" width="240"> |  |
 | 2026-12-23 | [mw_stride_v1_course](milestones/2026-12-23_mw_stride_v1_course/) | <img src="milestones/2026-12-23_mw_stride_v1_course/preview.gif" width="240"> |  |
 | 2026-12-23 | [multiweapon_v0b_course](milestones/2026-12-23_multiweapon_v0b_course/) | <img src="milestones/2026-12-23_multiweapon_v0b_course/preview.gif" width="240"> |  |
